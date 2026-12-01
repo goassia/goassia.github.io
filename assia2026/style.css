@@ -119,7 +119,7 @@
   cursor: pointer;
 }
 
-.lecture-actions button:enabled:hover,
+.lecture-actions button:where(:enabled):hover,
 .lecture-actions a:hover {
   background: #eaf1f5;
 }
@@ -129,4 +129,20 @@
   background: #f2f4f5;
   color: #626e75;
   cursor: default;
+}
+
+.lecture-actions button[aria-expanded="true"] {
+  background: #276184;
+  color: #fff;
+}
+
+.lecture-list p.lecture-detail {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding-top: 1rem;
+  border-top: 1px solid #dce3e7;
+  color: #333;
+  font-size: 1rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
 }
